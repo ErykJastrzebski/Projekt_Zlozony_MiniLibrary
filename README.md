@@ -1,2 +1,2 @@
 # Projekt_Zlozony
-Zaliczenie projektu zozłożonego Semestr26/27
+Zaliczenie projektu złożonego Semestr26/27
