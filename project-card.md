@@ -13,11 +13,11 @@ Logowanie, wylogowanie, dwie role, katalog, pełny CRUD książek, zgłoszenia, 
 ## Zespół
 | Osoba | Imię i nazwisko | Rola |
 |---|---|---|
-| 1 | [uzupełnij] | Product Owner + Developer |
-| 2 | [uzupełnij] | Scrum Master + Developer |
-| 3 | [uzupełnij] | Developer – backend/architektura |
-| 4 | [uzupełnij] | Developer – frontend |
-| 5 | [uzupełnij] | Developer – QA/DevOps + interesariusz |
+| 1 | [Michał Wójtowicz] | Product Owner + Developer |
+| 2 | [Jakub Wojdyński] | Scrum Master + Developer |
+| 3 | [Jakub Madej] | Developer – backend/architektura |
+| 4 | [Jakub Wosek] | Developer – frontend |
+| 5 | [Eryk Jastrzębski] | Developer – QA/DevOps + interesariusz |
 
 ## Realizacja
 Scrum, MoSCoW, GitHub i Trello. Proponowany stos: Python, Django, SQLite, HTML/CSS/Bootstrap. MVP do 23.12.2026, zakończenie do 15.01.2027. Skrócone sprinty zgodnie z ustalonym harmonogramem. Sukces: działający proces wypożyczenia i zwrotu oraz spełnienie W1–W10.
