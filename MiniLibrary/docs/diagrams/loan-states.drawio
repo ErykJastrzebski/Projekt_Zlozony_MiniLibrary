@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Loan States" id="loan-states-1">
+    <mxGraphModel dx="1200" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Start -->
+        <mxCell id="start" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="255" width="30" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- PENDING -->
+        <mxCell id="pending" value="PENDING&#xa;(Oczekujące)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="220" y="240" width="150" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- REJECTED -->
+        <mxCell id="rejected" value="REJECTED&#xa;(Odrzucone)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="220" y="420" width="150" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- ACTIVE -->
+        <mxCell id="active" value="ACTIVE&#xa;(Aktywne)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="620" y="240" width="150" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- RETURNED -->
+        <mxCell id="returned" value="RETURNED&#xa;(Zwrócone)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="620" y="420" width="150" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- End -->
+        <mxCell id="end" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="480" y="540" width="30" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Start -> PENDING -->
+        <mxCell id="t1" value="Czytelnik zgłasza&#xa;wypożyczenie" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;fontSize=11;" edge="1" parent="1" source="start" target="pending">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- PENDING -> PENDING (Nieudana akceptacja) -->
+        <mxCell id="t_pending_loop" value="Bibliotekarz akceptuje&#xa;[istnieje inne ACTIVE dla książki]&#xa;/ błąd walidacji" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;fontSize=11;curved=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pending" target="pending">
+          <mxGeometry x="0.1" y="35" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="258" y="160" />
+              <mxPoint x="333" y="160" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- PENDING -> REJECTED -->
+        <mxCell id="t2" value="Bibliotekarz odrzuca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;fontSize=11;" edge="1" parent="1" source="pending" target="rejected">
+          <mxGeometry x="-0.1" y="55" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- PENDING -> ACTIVE -->
+        <mxCell id="t3" value="Bibliotekarz akceptuje&#xa;[brak innego ACTIVE dla książki]&#xa;/ loan_date = now,&#xa;due_date = loan_date.date() + 14 dni" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;fontSize=11;" edge="1" parent="1" source="pending" target="active">
+          <mxGeometry y="30" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ACTIVE -> ACTIVE (Przedłużenie US14) -->
+        <mxCell id="t_active_loop" value="Czytelnik przedłuża&#xa;[ACTIVE, nieprzeterminowane, extended == False, brak PENDING]&#xa;/ due_date += 14 dni, extended = True" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;fontSize=11;curved=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="active" target="active">
+          <mxGeometry x="0.1" y="35" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="658" y="160" />
+              <mxPoint x="733" y="160" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ACTIVE -> RETURNED -->
+        <mxCell id="t4" value="Bibliotekarz rejestruje zwrot&#xa;/ return_date = now" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;fontSize=11;" edge="1" parent="1" source="active" target="returned">
+          <mxGeometry x="-0.1" y="75" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- REJECTED -> End -->
+        <mxCell id="t5" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;" edge="1" parent="1" source="rejected" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- RETURNED -> End -->
+        <mxCell id="t6" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endSize=12;" edge="1" parent="1" source="returned" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
