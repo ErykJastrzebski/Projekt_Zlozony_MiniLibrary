@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Panel czytelnika" id="page1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=none;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#24476B;strokeColor=none;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="MiniLibrary" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=25;fontColor=#FFFFFF;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="0" width="390" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Katalog" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#FFFFFF;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="690" y="0" width="140" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Moje wypożyczenia" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#FFFFFF;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="830" y="0" width="180" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Wyloguj się" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#FFFFFF;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="0" width="150" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Panel czytelnika" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=32;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="98" width="1120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Witaj, Kasiu! Sprawdź swoje wypożyczenia i terminy zwrotu." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="1120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="205" width="360" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="2" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=32;fontColor=#315D8A;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="215" width="320" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Aktywne wypożyczenia" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="262" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="420" y="205" width="360" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=32;fontColor=#315D8A;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="215" width="320" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Oczekujące zgłoszenia" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="262" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="800" y="205" width="360" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=32;fontColor=#315D8A;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="820" y="215" width="320" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="Zwrócone książki" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="820" y="262" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="Moje wypożyczenia i historia" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=24;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="334" width="1120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#E7EDF4;strokeColor=none;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="1120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="Książka" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="54" y="390" width="268" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="Data wypożyczenia" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="344" y="390" width="188" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="Termin zwrotu" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="554" y="390" width="188" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="Data zwrotu" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="764" y="390" width="188" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="Status" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="974" y="390" width="178" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="438" width="1120" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="Hobbit" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="54" y="438" width="266" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="04.12.2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="344" y="438" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="18.12.2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="554" y="438" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="—" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="764" y="438" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="Aktywne" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#198754;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="974" y="438" width="176" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="500" width="1120" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="Solaris" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="54" y="500" width="266" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="06.12.2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="344" y="500" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="20.12.2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="554" y="500" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="—" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="764" y="500" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="Aktywne" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#198754;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="974" y="500" width="176" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="38" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="562" width="1120" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="39" value="Wiedźmin" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="54" y="562" width="266" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="—" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="344" y="562" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="41" value="—" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="554" y="562" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="42" value="—" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="764" y="562" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="43" value="Oczekujące" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#A16207;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="974" y="562" width="176" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="44" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="624" width="1120" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="45" value="Lalka" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="54" y="624" width="266" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="46" value="18.11.2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="344" y="624" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="47" value="02.12.2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="554" y="624" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="48" value="01.12.2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="764" y="624" width="186" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="49" value="Zwrócone" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#198754;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="974" y="624" width="176" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="50" value="Standardowy okres wypożyczenia: 14 dni.  •  Dane przykładowe" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="702" width="1120" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="51" value="MiniLibrary  •  System zarządzania biblioteką" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="752" width="1120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Logowanie" id="page1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=none;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="MiniLibrary" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=36;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="55" width="1200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Twoja biblioteka w jednym miejscu" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="115" width="1200" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#243447;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="190" width="480" height="425" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Zaloguj się" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=28;fontColor=#24476B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="400" y="217" width="400" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Nazwa użytkownika" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="410" y="285" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Wpisz login" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#64748B;fontSize=15;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="410" y="315" width="380" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Hasło" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#243447;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="410" y="375" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Wpisz hasło" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D6DFE8;fontColor=#64748B;fontSize=15;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="410" y="405" width="380" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Zaloguj się" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#315D8A;strokeColor=none;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="410" y="475" width="380" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Nieprawidłowy login lub hasło (przykład)" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#FFF1F2;strokeColor=#FECACA;fontColor=#DC3545;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="410" y="540" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="MiniLibrary  •  System zarządzania biblioteką" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=13;fontColor=#64748B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="752" width="1120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
